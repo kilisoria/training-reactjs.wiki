@@ -1,0 +1,1 @@
+![](http://noeticforce.com/sites/default/files/learning-react-getting-started.png)
