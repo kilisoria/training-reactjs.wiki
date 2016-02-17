@@ -70,11 +70,11 @@ https://facebook.github.io/react/
 ![] (https://cask.scotch.io/2014/10/V70cSEC.png)
 
 ## References
-[Webpack] (https://github.com/webpack/webpack)
-[Babel] (https://babeljs.io/)
+* [Webpack] (https://github.com/webpack/webpack)
+* [Babel] (https://babeljs.io/)
 
 ## Links
-[Reactjs using .NET](http://reactjs.net/)
+* //TODO: Add the urls.
 
 ## Videos
 * [Introduction to React.js] (https://www.youtube.com/watch?v=XxVg_s8xAms)
