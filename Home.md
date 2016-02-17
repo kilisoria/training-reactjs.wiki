@@ -31,9 +31,9 @@ https://facebook.github.io/react/
   2. More detail here
 * State
   1. Trigger
-  2- Mutable
-*Unidirectional data flow as opposed to the two-way binding (Angularjs)
-*Combine Reactjs with frameworks as Backbone.js
+  2. Mutable
+* Unidirectional data flow as opposed to the two-way binding (Angularjs)
+* Combine Reactjs with frameworks as Backbone.js
 * Inherit in the Component  
      ![](http://blog.koalite.com/wp-content/uploads/react-info-flow.png)
 
@@ -50,14 +50,24 @@ https://facebook.github.io/react/
   2. componentDidMount
   3. shouldComponentUpdate
   4. componentWillUnmount
-
 * Spects
   1. getInitialState
   2. getDefaultProps
   3. mixins
-
 * State
   1. setState method.
+
+### Flux
+
+* It is an architecture that Facebook uses internally when working with React.
+* Dispatcher library. pub/sub handlers.
+* Flux => Individual components
+  1. Actions
+  2. Dispatcher
+  3. Stores
+  4. Controller Views
+
+![] (https://cask.scotch.io/2014/10/V70cSEC.png)
 
 ## References
 [Webpack] (https://github.com/webpack/webpack)
