@@ -76,5 +76,7 @@ https://facebook.github.io/react/
 [Reactjs using .NET](http://reactjs.net/)
 
 ## Videos
-[Introduction to React.js] (https://www.youtube.com/watch?v=XxVg_s8xAms)
-[Thinking in Components: Building Powerful UIs in React.js] (https://www.youtube.com/watch?v=xSGuffp0o6E)
+* [Introduction to React.js] (https://www.youtube.com/watch?v=XxVg_s8xAms)
+* [React.js - When, Where and How to Use It] (https://www.youtube.com/watch?v=zGNQaDhg94g)
+* [Thinking in Components: Building Powerful UIs in React.js] (https://www.youtube.com/watch?v=xSGuffp0o6E)
+* [Virtual DOM] (https://www.youtube.com/watch?v=-DX3vJiqxm4https://www.youtube.com/watch?v=-DX3vJiqxm4)
