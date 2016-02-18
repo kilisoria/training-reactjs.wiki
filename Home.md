@@ -70,6 +70,7 @@ https://facebook.github.io/react/
 ![] (https://cask.scotch.io/2014/10/V70cSEC.png)
 
 ## References
+* [Tutorial code] (https://github.com/reactjs/react-tutorial)
 * [Webpack] (https://github.com/webpack/webpack)
 * [Babel] (https://babeljs.io/)
 
@@ -81,3 +82,12 @@ https://facebook.github.io/react/
 * [React.js - When, Where and How to Use It] (https://www.youtube.com/watch?v=zGNQaDhg94g)
 * [Thinking in Components: Building Powerful UIs in React.js] (https://www.youtube.com/watch?v=xSGuffp0o6E)
 * [Virtual DOM] (https://www.youtube.com/watch?v=-DX3vJiqxm4https://www.youtube.com/watch?v=-DX3vJiqxm4)
+
+
+## Check
+* [From jsxtransformer to babel] (http://www.phpied.com/from-jsxtransformer-to-babel/)
+* [jsxtransform out] (https://facebook.github.io/react/blog/2015/06/12/deprecating-jstransform-and-react-tools.html)
+* [key?!] (http://stackoverflow.com/questions/32256492/react-getting-key-prop-warning-even-though-key-is-set)
+
+## Tools
+* [Complementary tools] (https://github.com/facebook/react/wiki/Complementary-Tools)
