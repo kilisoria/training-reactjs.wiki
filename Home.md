@@ -75,7 +75,11 @@ https://facebook.github.io/react/
 * [Babel] (https://babeljs.io/)
 
 ## Links
-* //TODO: Add the urls.
+* [The react way] (https://blog.risingstack.com/the-react-way-getting-started-tutorial/)
+* [VDOM - React’s diff algorithm] (http://snip.ly/ywCe#http://calendar.perfplanet.com/2013/diff/)
+* [Emitter] (https://github.com/facebook/emitter)
+* [KeyMirrors] (https://sdgluck.github.io/2015/08/12/key-mirrors/)
+* [html-tags vs. react-components] (http://snip.ly/7DTB#https://facebook.github.io/react/docs/jsx-in-depth.html#html-tags-vs.-react-components)
 
 ## Videos
 * [Introduction to React.js] (https://www.youtube.com/watch?v=XxVg_s8xAms)
@@ -83,11 +87,17 @@ https://facebook.github.io/react/
 * [Thinking in Components: Building Powerful UIs in React.js] (https://www.youtube.com/watch?v=xSGuffp0o6E)
 * [Virtual DOM] (https://www.youtube.com/watch?v=-DX3vJiqxm4https://www.youtube.com/watch?v=-DX3vJiqxm4)
 
+## Code
+* https://github.com/RisingStack/react-way-getting-started
+
+## Tools
+* [Complementary tools] (https://github.com/facebook/react/wiki/Complementary-Tools)
 
 ## Check
 * [From jsxtransformer to babel] (http://www.phpied.com/from-jsxtransformer-to-babel/)
 * [jsxtransform out] (https://facebook.github.io/react/blog/2015/06/12/deprecating-jstransform-and-react-tools.html)
 * [key?!] (http://stackoverflow.com/questions/32256492/react-getting-key-prop-warning-even-though-key-is-set)
 
-## Tools
-* [Complementary tools] (https://github.com/facebook/react/wiki/Complementary-Tools)
+## stackoverflow
+* [] ! (http://stackoverflow.com/questions/32461229/why-use-redux-over-facebook-flux)
+* []! (http://stackoverflow.com/questions/32021763/what-could-be-the-downsides-of-using-redux-instead-of-flux/32916602#32916602)
