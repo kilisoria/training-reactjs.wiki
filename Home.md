@@ -97,5 +97,5 @@ https://facebook.github.io/react/
 * [key?!] (http://stackoverflow.com/questions/32256492/react-getting-key-prop-warning-even-though-key-is-set)
 
 ## stackoverflow
-* [] ! (http://stackoverflow.com/questions/32461229/why-use-redux-over-facebook-flux)
-* []! (http://stackoverflow.com/questions/32021763/what-could-be-the-downsides-of-using-redux-instead-of-flux/32916602#32916602)
+* (http://stackoverflow.com/questions/32461229/why-use-redux-over-facebook-flux)
+* (http://stackoverflow.com/questions/32021763/what-could-be-the-downsides-of-using-redux-instead-of-flux/32916602#32916602)
