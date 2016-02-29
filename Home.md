@@ -25,10 +25,8 @@ https://facebook.github.io/react/
  1. Attributes, simple or JSON blob
  2. Immutable		
  3. Validation by “propTypes”
- 4. Validation details here
 * Events
   1. Listener
-  2. More detail here
 * State
   1. Trigger
   2. Mutable
