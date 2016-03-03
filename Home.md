@@ -84,6 +84,13 @@ https://facebook.github.io/react/
 * [React.js - When, Where and How to Use It] (https://www.youtube.com/watch?v=zGNQaDhg94g)
 * [Thinking in Components: Building Powerful UIs in React.js] (https://www.youtube.com/watch?v=xSGuffp0o6E)
 * [Virtual DOM] (https://www.youtube.com/watch?v=-DX3vJiqxm4https://www.youtube.com/watch?v=-DX3vJiqxm4)
+* [React.js Conf 2016] (https://www.youtube.com/playlist?list=PLb0IAmt7-GS0M8Q95RIc2lOM6nc77q1IY)
+
+## Code Cartoons
+
+* [Flux] (https://code-cartoons.com/a-cartoon-guide-to-flux-6157355ab207)
+* [Redux] (https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6#.y5po5c730)
+* [Relay] (https://code-cartoons.com/a-cartoon-intro-to-facebook-s-relay-part-1-3ec1a127bca5#.1rzz3vxxi)
 
 ## Code
 * https://github.com/RisingStack/react-way-getting-started
