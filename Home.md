@@ -25,11 +25,8 @@ https://facebook.github.io/react/
  1. Attributes, simple or JSON blob
  2. Immutable		
  3. Validation by “propTypes”
-* Events
-  1. Listener
 * State
-  1. Trigger
-  2. Mutable
+ 1. Mutable
 * Unidirectional data flow as opposed to the two-way binding (Angularjs)
 * Combine Reactjs with frameworks as Backbone.js
 * Inherit in the Component  
@@ -41,7 +38,7 @@ https://facebook.github.io/react/
 * Reactjs uses a fake DOM, in memory.
 * When happen changes, it run “diffing” algorithm, later reconciliation to update the real DOM. 
 
-### Specs, Lifecycle & State
+### Component > Specs, Lifecycle & State
 * The “render” method is the only spec required.
 * Lifecycle
   1. componentWillMount
@@ -55,8 +52,9 @@ https://facebook.github.io/react/
 * State
   1. setState method.
 
-### Flux
+## Flux
 
+* https://facebook.github.io/flux/docs/overview.html
 * It is an architecture that Facebook uses internally when working with React.
 * Dispatcher library. pub/sub handlers.
 * Flux => Individual components
@@ -67,19 +65,36 @@ https://facebook.github.io/react/
 
 ![] (https://cask.scotch.io/2014/10/V70cSEC.png)
 
+## Redux
+
+* http://redux.js.org/
+
 ## References
 * [Tutorial code] (https://github.com/reactjs/react-tutorial)
 * [Webpack] (https://github.com/webpack/webpack)
 * [Babel] (https://babeljs.io/)
 
 ## Links
+* Main
+  * https://github.com/enaqx/awesome-react
 * [The react way] (https://blog.risingstack.com/the-react-way-getting-started-tutorial/)
 * [VDOM - React’s diff algorithm] (http://snip.ly/ywCe#http://calendar.perfplanet.com/2013/diff/)
 * [Emitter] (https://github.com/facebook/emitter)
 * [KeyMirrors] (https://sdgluck.github.io/2015/08/12/key-mirrors/)
 * [html-tags vs. react-components] (http://snip.ly/7DTB#https://facebook.github.io/react/docs/jsx-in-depth.html#html-tags-vs.-react-components)
+* Comparatives
+   * (https://www.quora.com/What-are-the-pros-and-cons-of-React-js-and-Flux-Are-they-the-future-of-front-end-development)    
+   * (https://www.airpair.com/angularjs/posts/angular-vs-react-the-tie-breaker)
+   * (http://www.8sph.com/blog/angular-or-react-learning-curve)
+* Isomorphic
+   * (http://reactjsnews.com/isomorphic-javascript-with-react-node/)
+   * (https://www.smashingmagazine.com/2015/04/react-to-the-future-with-isomorphic-apps/)
+   * [Examples] (https://react.rocks/tag/Isomorphic) 
+* Testing
+  * (https://medium.com/airbnb-engineering/enzyme-javascript-testing-utilities-for-react-a417e5e5090f#.jmch9816h)
 
 ## Videos
+* [EggHead.io] (https://egghead.io/lessons/react-react-fundamentals-development-environment-setup?series=react-fundamentals) 
 * [Introduction to React.js] (https://www.youtube.com/watch?v=XxVg_s8xAms)
 * [React.js - When, Where and How to Use It] (https://www.youtube.com/watch?v=zGNQaDhg94g)
 * [Thinking in Components: Building Powerful UIs in React.js] (https://www.youtube.com/watch?v=xSGuffp0o6E)
@@ -101,8 +116,8 @@ https://facebook.github.io/react/
 ## Check
 * [From jsxtransformer to babel] (http://www.phpied.com/from-jsxtransformer-to-babel/)
 * [jsxtransform out] (https://facebook.github.io/react/blog/2015/06/12/deprecating-jstransform-and-react-tools.html)
-* [key?!] (http://stackoverflow.com/questions/32256492/react-getting-key-prop-warning-even-though-key-is-set)
 
 ## stackoverflow
+* (http://stackoverflow.com/questions/32256492/react-getting-key-prop-warning-even-though-key-is-set)
 * (http://stackoverflow.com/questions/32461229/why-use-redux-over-facebook-flux)
 * (http://stackoverflow.com/questions/32021763/what-could-be-the-downsides-of-using-redux-instead-of-flux/32916602#32916602)
