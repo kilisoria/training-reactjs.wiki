@@ -77,23 +77,32 @@ https://facebook.github.io/react/
 ## Links
 * Main
   * https://github.com/enaqx/awesome-react
-* [The react way] (https://blog.risingstack.com/the-react-way-getting-started-tutorial/)
-* [VDOM - React’s diff algorithm] (http://snip.ly/ywCe#http://calendar.perfplanet.com/2013/diff/)
-* [Emitter] (https://github.com/facebook/emitter)
-* [KeyMirrors] (https://sdgluck.github.io/2015/08/12/key-mirrors/)
-* [html-tags vs. react-components] (http://snip.ly/7DTB#https://facebook.github.io/react/docs/jsx-in-depth.html#html-tags-vs.-react-components)
+  * [The react way] (https://blog.risingstack.com/the-react-way-getting-started-tutorial/)
+  * [VDOM - React’s diff algorithm] (http://snip.ly/ywCe#http://calendar.perfplanet.com/2013/diff/)
 * Comparatives
    * (https://www.quora.com/What-are-the-pros-and-cons-of-React-js-and-Flux-Are-they-the-future-of-front-end-development)    
    * (https://www.airpair.com/angularjs/posts/angular-vs-react-the-tie-breaker)
    * (http://www.8sph.com/blog/angular-or-react-learning-curve)
+   * (http://snip.ly/7DTB#https://facebook.github.io/react/docs/jsx-in-depth.html#html-tags-vs.-react-components)
 * Isomorphic
    * (http://reactjsnews.com/isomorphic-javascript-with-react-node/)
    * (https://www.smashingmagazine.com/2015/04/react-to-the-future-with-isomorphic-apps/)
    * [Examples] (https://react.rocks/tag/Isomorphic) 
 * Testing
   * (https://medium.com/airbnb-engineering/enzyme-javascript-testing-utilities-for-react-a417e5e5090f#.jmch9816h)
+  * (http://codeheaven.io/testing-react-components-with-enzyme/)
+* Flux
+ * (https://medium.com/swlh/the-case-for-flux-379b7d1982c6#.4xv4llkj0)
+ * (http://pixelhunter.me/post/110248593059/flux-solutions-compared-by-example)
+* Patterns
+ * (http://shichuan.github.io/javascript-patterns/) 
+ * (http://www.joezimjs.com/javascript/javascript-design-patterns-chain-of-responsibility/)
+* Misc
+ * [Emitter] (https://github.com/facebook/emitter)
+ * [KeyMirrors] (https://sdgluck.github.io/2015/08/12/key-mirrors/)
 
 ## Videos
+
 * [EggHead.io] (https://egghead.io/lessons/react-react-fundamentals-development-environment-setup?series=react-fundamentals) 
 * [Introduction to React.js] (https://www.youtube.com/watch?v=XxVg_s8xAms)
 * [React.js - When, Where and How to Use It] (https://www.youtube.com/watch?v=zGNQaDhg94g)
