@@ -5,7 +5,6 @@ https://facebook.github.io/react/
 ## Base concepts	
 
 * No framework, UI Library, think it as the “View” of the traditional MVC.
-* For default doesn't include routing, access to rest services, ID, modules, etc.
 * Implementation on the browser initially but server side as well.
 * DOM is slow then Reactjs gives a Virtual DOM, tree representation in JS Faster. 
 * Read/ Write on the virtual DOM, it try to find efficient way to update the Browser’s DOM.
