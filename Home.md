@@ -8,12 +8,7 @@ https://facebook.github.io/react/
 * Implementation on the browser initially but server side as well.
 * DOM is slow then Reactjs gives a Virtual DOM, tree representation in JS Faster. 
 * Read/ Write on the virtual DOM, it try to find efficient way to update the Browser’s DOM.
-* Mixing HTML + JS (strange)
-* Custom element
-* JSX (JS syntax extension similar to XML) => Babel 
-   1. JSXTransformer
-   2. Babel-core/[v]/Browser
-   3. Also it is available use directly VanillaJS
+* JSX - JS syntax extension similar to XML - Mixing HTML + JS (dark part) 
 * Build-time or in-browser transform (testing/ playing).
   1. Browserify or Webpack
   2. script inline
@@ -27,7 +22,7 @@ https://facebook.github.io/react/
 * State
  1. Mutable
 * Unidirectional data flow as opposed to the two-way binding (Angularjs)
-* Combine Reactjs with frameworks as Backbone.js
+* Combine Reactjs with frameworks as Backbone.js or Meteor.
 * Inherit in the Component  
      ![](http://blog.koalite.com/wp-content/uploads/react-info-flow.png)
 
@@ -129,3 +124,6 @@ https://facebook.github.io/react/
 * (http://stackoverflow.com/questions/32256492/react-getting-key-prop-warning-even-though-key-is-set)
 * (http://stackoverflow.com/questions/32461229/why-use-redux-over-facebook-flux)
 * (http://stackoverflow.com/questions/32021763/what-could-be-the-downsides-of-using-redux-instead-of-flux/32916602#32916602)
+
+## use cases
+* [Netflix] (http://techblog.netflix.com/2015/01/netflix-likes-react.html)
